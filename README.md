@@ -1,19 +1,9 @@
-# 벼락토익
+# 벼락보카 안내 페이지 이동
 
-시험일을 거꾸로 계산해 오늘 외울 토익 단어를 정해 주는 앱.
+앱 이름이 **벼락보카**로 바뀌면서 개인정보처리방침·이용약관·고객 지원 페이지가 새 주소로 이동했습니다.
+기존 1.0.0 앱과 스토어 링크가 깨지지 않도록 이 저장소는 유지되며 각 페이지가 새 주소로 자동 이동합니다.
 
-## 문서
-
-- [개인정보처리방침](privacy.md)
-- [이용약관](terms.md)
-- [고객 지원](support.md)
-
-## 문의
-
-[ung@sai-korean.com](mailto:ung@sai-korean.com)
-
-TOEIC®은 ETS의 등록상표이며, 이 앱은 ETS의 보증·승인을 받지 않았습니다.
-
----
-
-© 2026 unglazed. All rights reserved.
+- 홈: https://jaeungjang.github.io/byeorak-voca-legal/
+- 개인정보처리방침: https://jaeungjang.github.io/byeorak-voca-legal/privacy
+- 이용약관: https://jaeungjang.github.io/byeorak-voca-legal/terms
+- 고객 지원: https://jaeungjang.github.io/byeorak-voca-legal/support
